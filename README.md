@@ -12,7 +12,7 @@ Full Stack Developer bridging software intelligence with hardware to build relia
 
 
 ### Vision
-Working toward becoming a **Mechatronics & Robotics AI Engineer**—creating humanized intelligent hardware and applying technology to solve real-world challenges in human support, agriculture, and natural sectors like water and air.
+Working toward becoming a **Mechatronics & Robotics AI Engineer**—creating humanized intelligent hardware and applying technology to solve real-world challenges in human support, agriculture, and natural sectors.
 
 ---
 
